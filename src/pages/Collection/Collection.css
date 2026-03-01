@@ -1,0 +1,47 @@
+.collection-page {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-lg);
+}
+
+.empty-state {
+  text-align: center;
+  padding: var(--space-xl);
+  color: var(--color-text-muted);
+}
+
+.empty-state .hint {
+  font-size: 0.85rem;
+  margin-top: var(--space-sm);
+}
+
+.collection-list {
+  list-style: none;
+}
+
+.collection-list li {
+  margin-bottom: var(--space-lg);
+}
+
+.item-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--space-sm);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.remove-btn {
+  color: var(--color-error);
+  font-size: 0.8rem;
+}
+
+.remove-btn:hover {
+  text-decoration: underline;
+}

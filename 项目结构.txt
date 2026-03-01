@@ -1,0 +1,14 @@
+src/
+├── components/
+│   ├── Layout/         # 底部导航布局
+│   ├── calendar/       # 热力图日历
+│   └── quotes/         # 哲思卡
+├── pages/
+│   ├── Home/           # 日历首页
+│   ├── Record/         # 每日记录
+│   ├── Stats/          # 统计
+│   ├── Collection/     # 哲思收藏
+│   └── Settings/       # 设置
+├── services/           # 存储、名言、通知
+├── stores/             # Zustand 状态
+└── types/              # 类型定义

@@ -1,0 +1,11 @@
+node_modules
+dist
+*.local
+.DS_Store
+*.log
+.env
+.env.*
+*.tsbuildinfo
+prd_content.txt
+~$*
+项目结构.txt
